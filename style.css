@@ -1,0 +1,11 @@
+body {
+    background-color: black;
+    color: white;
+}
+nav {
+    flex-direction: row;
+    align-content: center;
+    align-items: center;
+    text-align: center;
+}
+
